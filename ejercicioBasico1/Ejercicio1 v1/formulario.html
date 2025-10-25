@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Version 1</title>
+    </head>
+    <body>
+        <form action="recoger.php" method="POST">
+            <label id="n1">Numero 1:</label>
+            <input type="text" name="n1" id="n1">
+            <br/>
+            <label id="n2">Numero 2:</label>
+            <input type="text" name="n2" id="n2">
+
+            <h4>ESCOGE OPERACION</h4>
+
+            <label id="suma">Suma</label>
+            <input type = "checkbox" id="suma" name="operacion" value="suma">
+            <label id="resta">Resta</label>
+            <input type = "checkbox" id="resta" name="operacion" value="resta">
+            <label id="multiplicacion">multiplicacion</label>
+            <input type = "checkbox" id="multiplicacion" name="operacion" value="multiplicacion">
+            <label id="division">Division</label>
+            <input type = "checkbox" id="division" name="operacion" value="division">
+
+            <input type = "submit" value = "calcular">
+        </form>
+    </body>
+</html>
